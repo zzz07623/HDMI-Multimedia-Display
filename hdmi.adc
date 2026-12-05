@@ -1,0 +1,13 @@
+set_pin_assignment	{ ddc_scl }	{ LOCATION = E15; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = PULLUP; }
+set_pin_assignment	{ ddc_sda }	{ LOCATION = F15; IOSTANDARD = LVCMOS33; DRIVESTRENGTH = 8; PULLTYPE = PULLUP; }
+set_pin_assignment	{ sys_clk }	{ LOCATION = C4; IOSTANDARD = LVCMOS33; PULLTYPE = PULLUP; }
+set_pin_assignment	{ sys_rst_n }	{ LOCATION = D5; IOSTANDARD = LVCMOS33; PULLTYPE = PULLUP; }
+set_pin_assignment	{ tmds_clk_p }	{ LOCATION = C17; IOSTANDARD = TMDS33; PULLTYPE = NONE; }
+set_pin_assignment	{ tmds_data_p[0] }	{ LOCATION = G16; IOSTANDARD = TMDS33; PULLTYPE = NONE; }
+set_pin_assignment	{ tmds_data_p[1] }	{ LOCATION = F17; IOSTANDARD = TMDS33; PULLTYPE = NONE; }
+set_pin_assignment	{ tmds_data_p[2] }	{ LOCATION = H14; IOSTANDARD = TMDS33; PULLTYPE = NONE; }
+
+
+
+
+
